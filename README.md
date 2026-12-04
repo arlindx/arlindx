@@ -38,12 +38,15 @@ I believe in continuous learning, practical experience and building solutions th
 **Development**
 
 ![C#](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=FFFFFF)
-![.NET](https://img.shields.io/badge/.NET-111111?style=for-the-badge&logo=dotnet&logoColor=FFFFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
+&nbsp;
+![.NET](https://img.shields.io/badge/.NET-111111?style=for-the-badge&labelColor=111111)
+&nbsp;
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge)
 
 **Database**
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-111111?style=for-the-badge&logo=microsoftsqlserver&logoColor=FFFFFF)
+&nbsp;
 ![DBeaver](https://img.shields.io/badge/DBeaver-111111?style=for-the-badge&logo=dbeaver&logoColor=FFFFFF)
 
 ---
