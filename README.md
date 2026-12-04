@@ -55,8 +55,7 @@ I believe in continuous learning, practical experience and building solutions th
 
 <div align="center">
 
-<br><br>
-
+<br>
 <img src="https://streak-stats.demolab.com?user=arlindx&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777" />
 
 </div>
