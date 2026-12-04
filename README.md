@@ -5,7 +5,7 @@
 
 <br>
 
-# Guilherme Gonçalves Santos
+# Guilherme Santos
 
 **IT Support · Software Development · Database Management**
 
